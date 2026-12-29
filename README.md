@@ -25,3 +25,7 @@ Open [http://localhost:3000](http://localhost:3000) in your browser.
 - `npm run build` — build for production
 - `npm run start` — run the production build locally
 - `npm run lint` — run ESLint
+
+## Engineering guide
+
+[Architecture, local setup and verification](docs/README.md)

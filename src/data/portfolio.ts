@@ -127,11 +127,11 @@ export const PORTFOLIO = {
       problem:
         "Segmenting brain tumors accurately from MRI scans requires effective deep learning architectures and well-tuned hyperparameters.",
       solution:
-        "Built a U-Net deep learning segmentation model with preprocessing, data augmentation, and Particle Swarm Optimization (PSO) for hyperparameter tuning.",
+        "Built a U-Net deep learning segmentation model with preprocessing, data augmentation, and Particle Swarm Optimization (PSO) to search around preset parameter targets.",
       result:
         "Evaluated segmentation quality using Dice Score and Intersection over Union (IoU) metrics.",
       stack: ["Python", "U-Net", "Deep Learning", "PSO"],
-      repoUrl: "https://github.com/Mano865/Brain-Tumor-Segmentation-U-Net-PSO-",
+      repoUrl: "https://github.com/Mano865/brain-tumor-segmentation",
       liveUrl: null,
       coverImage: "/projects/brain-tumor-segmentation.webp",
       imageTodo: "TODO: Replace decorative cover with real MRI segmentation output when ready",
@@ -149,7 +149,7 @@ export const PORTFOLIO = {
       result:
         "Built and evaluated a dialect-aware translation pipeline tailored to Egyptian Arabic.",
       stack: ["Python", "Hugging Face Transformers", "NLP", "Machine Translation"],
-      repoUrl: "https://github.com/Mano865/Machine-Translation-",
+      repoUrl: "https://github.com/Mano865/english-egyptian-arabic-translation",
       liveUrl: null,
       coverImage: "/projects/machine-translation.webp",
       imageTodo: "TODO: Replace decorative cover with real translation example screenshot when ready",
@@ -163,11 +163,11 @@ export const PORTFOLIO = {
       problem:
         "Manual and grid-search hyperparameter tuning for recurrent text classifiers is time-consuming and can miss stronger configurations.",
       solution:
-        "Built an LSTM-based spam classifier over a standard NLP preprocessing pipeline and used Grey Wolf Optimizer (GWO) to tune embedding size, learning rate, and hidden units.",
+        "Built an LSTM-based spam classifier over a standard NLP preprocessing pipeline and used Grey Wolf Optimizer (GWO) to tune layer count and neurons per layer.",
       result:
         "Compared GWO-optimized configurations against baseline models to measure the accuracy gain from metaheuristic tuning.",
       stack: ["Python", "LSTM", "GWO", "NLP"],
-      repoUrl: "https://github.com/Mano865/Spam-OR-Ham",
+      repoUrl: "https://github.com/Mano865/sms-spam-detection-gwo",
       liveUrl: null,
       coverImage: "/projects/sms-spam-detection.webp",
       imageTodo: "TODO: Replace decorative cover with real baseline vs. GWO chart when ready",
@@ -181,11 +181,11 @@ export const PORTFOLIO = {
       problem:
         "Distinguishing authentic speech from synthetic (deepfake) audio requires robust acoustic feature extraction and awareness of ethical risks.",
       solution:
-        "Designed an audio classification pipeline using short-time cepstral/LMDC-based feature extraction grounded in signal-processing fundamentals.",
+        "Designed an audio classification pipeline using MFCC and spectral-based feature extraction grounded in signal-processing fundamentals.",
       result:
         "Delivered a classification pipeline separating authentic from synthetic audio alongside an examination of ethical implications.",
-      stack: ["Python", "Signal Processing", "Cepstral / LMDC", "Classification"],
-      repoUrl: "https://github.com/Mano865/Audio-Deep-Fake-Detection",
+      stack: ["Python", "Signal Processing", "MFCC and spectral", "Classification"],
+      repoUrl: "https://github.com/Mano865/audio-deepfake-detection",
       liveUrl: null,
       coverImage: "/projects/audio-deepfake-detection.webp",
       imageTodo: "TODO: Replace decorative cover with real spectrogram/pipeline diagram when ready",
